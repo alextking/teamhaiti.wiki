@@ -2,7 +2,7 @@
 Thesis Statement: 
 
 ## Geographic Location 
-Haiti is located between Cuba and Puerto Rico, south of the Turks and Caicos. It shares the Island of Hispaniola with the Dominican republic.
+Haiti is located between Cuba and Puerto Rico, south of the Turks and Caicos. It shares the Island of Hispaniola with the Dominican Republic.
 
 ## Climate
 
