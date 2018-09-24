@@ -3,7 +3,8 @@
 ## Personal Information
 1. Name: Alexandra King
 2. Email: alex.wave.king@tamu.edu
-3. Team: Haiti
+3. Team: Haiti 
+4. Issue: Deforestation 
 
 ## Deforestation
 Page | Link
