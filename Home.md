@@ -6,7 +6,7 @@
 3. Team: Haiti
 
 ## Deforestation
-| :---: | :---: |
+
 | 01 | (Introduction/01/01.md)
 | 02 | (Causes/012/02.md)
 | 03 | (Consequences/03/03.md)
