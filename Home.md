@@ -9,7 +9,7 @@
 ## Deforestation
 Page | Link
 | :---: | :---: |
-| 01 | [01](Introduction/01/01.md)
+| 01 | [Introduction](Introduction/01/01.md)
 | 02 | [02](Causes/012/02.md)
 | 03 | [03](Consequences/03/03.md)
 | 04 | [04](Solution/04/04.md)
