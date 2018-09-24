@@ -1,6 +1,6 @@
 # How can you help deforestation in Haiti?
 
-## How can you help animals?
+## How can you help the animals?
 
 ## What the economy needs to change.
 
